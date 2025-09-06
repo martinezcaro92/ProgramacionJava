@@ -1,4 +1,4 @@
-package ejercicios;
+package Tema3_4_Bucles;
 
 import java.util.Scanner;
 

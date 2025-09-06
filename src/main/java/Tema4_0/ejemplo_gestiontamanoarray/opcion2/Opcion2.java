@@ -3,16 +3,15 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package ejemplo_gestiontamañoarray.opcion3;
+package Tema4_0.ejemplo_gestiontamanoarray.opcion2;
 
-import ejemplo_gestiontamañoarray.opcion1.*;
 import java.util.Scanner;
 
 /**
  *
  * @author Juan Antonio Cuello Alarcon
  */
-public class Opcion3 {
+public class Opcion2 {
 
     /**
      * @param args the command line arguments
@@ -22,27 +21,26 @@ public class Opcion3 {
         Scanner teclado=new Scanner(System.in);
         //Alumno alu;
         
-        Grupo claseDAW1=new Grupo("DAW1");
+        Grupo miClase=new Grupo("Grupo_TIA");
         
-        claseDAW1.addAlumno(new Alumno("Mortadelo",20));
-        claseDAW1.addAlumno(new Alumno("Filemon",18));
-        claseDAW1.addAlumno(new Alumno("Carpanta",30));
+        miClase.addAlumno(new Alumno("Mortadelo",20));
+        miClase.addAlumno(new Alumno("Filemon",18));
+        miClase.addAlumno(new Alumno("Carpanta",30));
         
-        claseDAW1.listarGrupo();
+        miClase.listarGrupo();
         
         System.out.println("");
         System.out.print("Introduce ID:");
         int id=Integer.parseInt(teclado.nextLine());
         
-        Alumno alu=claseDAW1.buscarAlumno(id);
+        Alumno alu=miClase.buscarAlumno(id);
         
-        if (alu==null){
-            System.out.println("Alumno no encontrado");
+        if (alu!=null){
+              alu.imprimirDetalles();
         }
         else{
-            alu.imprimirDetalles();
+            System.out.println("Alumno no encontrado");
         }
-       
         
         
         

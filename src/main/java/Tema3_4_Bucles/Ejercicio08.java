@@ -3,7 +3,7 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package ejercicios;
+package Tema3_4_Bucles;
 
 import java.util.Scanner;
 

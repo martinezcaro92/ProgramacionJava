@@ -1,4 +1,4 @@
-package ejercicios;
+package Tema3_4_Bucles;
 
 /*
  * To change this license header, choose License Headers in Project Properties.

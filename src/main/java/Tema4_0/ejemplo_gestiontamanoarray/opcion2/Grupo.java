@@ -3,9 +3,7 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package ejemplo_gestiontamañoarray.opcion2;
-
-import ejemplo_gestiontamañoarray.opcion1.*;
+package Tema4_0.ejemplo_gestiontamanoarray.opcion2;
 
 /**
  *
